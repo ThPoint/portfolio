@@ -525,6 +525,20 @@ export const achievements: Achievement[] = [
     ],
   },
   {
+    slug: "atom-dictation",
+    kind: "contest",
+    title: "III Атом-диктант",
+    year: "2026",
+    result: "Участник",
+    summary: "Диплом участника. В рамках проекта «Притяжение АТОМА».",
+    photos: [
+      {
+        src: publicUrl("/media/atom-dictation-2026.jpg"),
+        alt: "Диплом участника III Атом-диктанта",
+      },
+    ],
+  },
+  {
     slug: "young-researchers",
     kind: "conference",
     title: "XXVI Всероссийская конференция-конкурс «Юные исследователи — науке и технике»",
@@ -561,6 +575,20 @@ export const achievements: Achievement[] = [
       {
         src: publicUrl("/media/big-break-2025.jpg"),
         alt: "Сертификат участника конкурса «Большая перемена», 2025",
+      },
+    ],
+  },
+  {
+    slug: "big-break-2026",
+    kind: "contest",
+    title: "Всероссийский конкурс «Большая перемена»",
+    year: "2026",
+    result: "Полуфиналист",
+    summary: "ВДЦ «Океан», Владивосток.",
+    photos: [
+      {
+        src: publicUrl("/media/big-break-2026.jpg"),
+        alt: "Диплом полуфиналиста конкурса «Большая перемена», 2026",
       },
     ],
   },
