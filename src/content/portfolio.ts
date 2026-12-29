@@ -477,6 +477,25 @@ export const achievements: Achievement[] = [
     ],
   },
   {
+    slug: "first-in-city",
+    kind: "contest",
+    title: "Всероссийский конкурс «Первые в городе»",
+    year: "1 сентября 2025",
+    result: "Участник",
+    summary: "«Движение первых» и Росатом.",
+    projectLink: {
+      slug: "electrolyzer",
+      label: "Создание водородной горелки",
+      lead: "Проект участия",
+    },
+    photos: [
+      {
+        src: publicUrl("/media/first-in-city-2025.jpg"),
+        alt: "Сертификат участника конкурса «Первые в городе», 1 сентября 2025",
+      },
+    ],
+  },
+  {
     slug: "young-researchers",
     kind: "conference",
     title: "XXVI Всероссийская конференция-конкурс «Юные исследователи — науке и технике»",
