@@ -395,12 +395,21 @@ export const achievements: Achievement[] = [
   {
     slug: "icebreaker",
     kind: "contest",
-    title: "Ледокол знаний",
-    year: "2024–2025",
+    title: "Ледокол Знаний",
+    year: "2025",
     result: "Финалист",
-    summary:
-      "Очки дополненной реальности «РосОко» для хирургов. Отдельная идея — опереться на квантовые вычисления в сложных операциях.",
-    photos: [],
+    summary: "Всероссийский просветительский проект «Ледокол Знаний».",
+    links: [
+      { label: "Конкурс", href: "https://goarctic.energy" },
+      { label: "Награждение", href: "https://vk.ru/wall-207724832_3190" },
+    ],
+    projectLink: { slug: "rosoko", label: "РосОко", lead: "Участвовал с проектом" },
+    photos: [
+      {
+        src: publicUrl("/media/icebreaker-2025.jpg"),
+        alt: "Письмо АНО «ИЦАО» о финалисте проекта «Ледокол знаний 2025»",
+      },
+    ],
   },
   {
     slug: "young-researchers",
