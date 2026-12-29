@@ -89,9 +89,9 @@ export const directions = [
 ];
 
 export const toolkit = [
-  { name: "Код", note: "Python, C++, NumPy, OpenCV, YOLO, Arduino IDE." },
-  { name: "Модель", note: "Компас-3D, SolidWorks и программы для 3D-печати." },
-  { name: "Руки", note: "Экструдер, 3D-принтер, фрезерный и лазерный ЧПУ, спектрометр, хроматограф." },
+  { name: "Библиотеки", note: "Python, C++, NumPy, OpenCV, YOLO, Arduino IDE." },
+  { name: "3D-печать", note: "Компас-3D, SolidWorks и программы для 3D-печати." },
+  { name: "Изготовление", note: "Экструдер, 3D-принтер, фрезерный и лазерный ЧПУ, спектрометр, хроматограф." },
   { name: "Метод", note: "Гипотеза, контролируемый опыт, прототип, статистика, вывод." },
 ];
 
