@@ -606,8 +606,17 @@ export const achievements: Achievement[] = [
     year: "2026",
     result: "Победитель",
     summary:
-      "Победа с проектом мастер-классов по жидкому азоту для школьников 10–14 лет.",
-    photos: [],
+      "Победа с проектом мастер-классов по жидкому азоту для школьников 10–14 лет. Медаль № 1011, Москва.",
+    photos: [
+      {
+        src: publicUrl("/media/my-country-medal-front.jpg"),
+        alt: "Лицевая сторона медали Всероссийского проекта «Моя страна — моя Россия»",
+      },
+      {
+        src: publicUrl("/media/my-country-medal-back.jpg"),
+        alt: "Оборот медали: город Москва, № 1011",
+      },
+    ],
   },
   {
     slug: "vzlet",
