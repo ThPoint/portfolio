@@ -148,7 +148,7 @@ function authPopupPlugin(): Plugin {
 const githubPages = process.env.GITHUB_PAGES === "1";
 
 export default defineConfig(({ command, isPreview }) => ({
-  base: githubPages ? "/pugachev-portfolio/" : "/",
+  base: githubPages ? "/portfolio/" : "/",
   server: {
     host: "0.0.0.0",
     port: 8080,
