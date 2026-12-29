@@ -1,0 +1,49 @@
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { Gallery } from "@/components/gallery";
+import { SiteFrame } from "@/components/site-frame";
+import { getAchievement } from "@/content/portfolio";
+
+export const Route = createFileRoute("/achievements/$slug")({
+  head: ({ params }) => ({
+    meta: [{ title: `${getAchievement(params.slug)?.title ?? "Достижение"} — Матвей Пугачев` }],
+  }),
+  component: AchievementPage,
+});
+
+function AchievementPage() {
+  const { slug } = Route.useParams();
+  const item = getAchievement(slug);
+
+  if (!item) {
+    return (
+      <SiteFrame active="achievements">
+        <section className="section">
+          <Link to="/achievements" className="back">
+            ← Все достижения
+          </Link>
+          <h1 className="page-title">Такой страницы нет.</h1>
+        </section>
+      </SiteFrame>
+    );
+  }
+
+  return (
+    <SiteFrame active="achievements">
+      <section className="section">
+        <Link to="/achievements" className="back">
+          ← Все достижения
+        </Link>
+        <div className="kicker" style={{ marginTop: 28 }}>
+          <b>{item.kind === "event" ? "Мероприятие" : "Конкурс"}</b>
+          <span>{item.year}</span>
+        </div>
+        <h1 className="page-title">{item.title}</h1>
+        {item.result ? <p className="result">{item.result}</p> : null}
+        <div className="lede">
+          <p>{item.summary}</p>
+        </div>
+        <Gallery photos={item.photos} />
+      </section>
+    </SiteFrame>
+  );
+}
