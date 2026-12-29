@@ -403,6 +403,11 @@ export const achievements: Achievement[] = [
     year: "3–4 апреля 2025",
     result: "Участник",
     summary: "Томский политехнический университет. Сертификат участника.",
+    projectLink: {
+      slug: "electrolyzer",
+      label: "Создание водородной горелки",
+      lead: "Участвовал с проектом",
+    },
     photos: [
       {
         src: publicUrl("/media/young-researchers-2025.jpg"),
