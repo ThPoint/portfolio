@@ -412,6 +412,20 @@ export const achievements: Achievement[] = [
     ],
   },
   {
+    slug: "science-universe",
+    kind: "contest",
+    title: "Научная Вселенная",
+    year: "",
+    result: "Топ-180",
+    summary: "Всероссийский научно-просветительский конкурс «Научная Вселенная».",
+    photos: [
+      {
+        src: publicUrl("/media/science-universe.jpg"),
+        alt: "Сертификат топ-180 конкурса «Научная Вселенная»",
+      },
+    ],
+  },
+  {
     slug: "young-researchers",
     kind: "conference",
     title: "XXVI Всероссийская конференция-конкурс «Юные исследователи — науке и технике»",

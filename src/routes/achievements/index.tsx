@@ -66,7 +66,9 @@ function Section({
             <span className="row-go">→</span>
             <span className="row-meta">
               {item.year}
-              {item.result ? <span className="row-result"> · {item.result}</span> : null}
+              {item.result ? (
+                <span className="row-result">{item.year ? " · " : ""}{item.result}</span>
+              ) : null}
             </span>
             {item.summary ? <p className="row-blurb">{item.summary}</p> : null}
           </Link>

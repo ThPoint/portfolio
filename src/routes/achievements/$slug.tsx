@@ -37,7 +37,7 @@ function AchievementPage() {
           <b>
             {item.kind === "forum" ? "Форум" : item.kind === "conference" ? "Конференция" : "Конкурс"}
           </b>
-          <span>{item.year}</span>
+          {item.year ? <span>{item.year}</span> : null}
         </div>
         <h1 className={item.title.length > 80 ? "page-title page-title-long" : "page-title"}>
           {item.title}
