@@ -21,7 +21,7 @@ export type Achievement = {
   year: string;
   result?: string;
   summary: string;
-  links?: { label: string; href: string }[];
+  links?: { label: string; href: string; download?: boolean }[];
   photos: Photo[];
 };
 
@@ -233,6 +233,11 @@ export const achievements: Achievement[] = [
       {
         label: "Лицей «Сириус»",
         href: "https://lyceum.sirius.ru/partner-programs/profilnaya-obrazovatelnaya-smena-gosudarstvennoy-korporatsii-po-atomnoy-energii-rosatom/",
+      },
+      {
+        label: "Презентация защиты «Тайна АЭС: разгадай код энергии!»",
+        href: publicUrl("/media/rosatom-sirius.pptx"),
+        download: true,
       },
     ],
     photos: [

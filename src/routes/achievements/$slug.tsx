@@ -44,13 +44,20 @@ function AchievementPage() {
         </h1>
         {item.result ? <p className="result">{item.result}</p> : null}
         {item.links?.length ? (
-          <p className="ext-links">
+          <ul className="ext-links">
             {item.links.map((link) => (
-              <a key={link.href} href={link.href} target="_blank" rel="noreferrer">
-                {link.label}
-              </a>
+              <li key={link.href}>
+                <a
+                  href={link.href}
+                  target="_blank"
+                  rel="noreferrer"
+                  download={link.download ? "rosatom-sirius.pptx" : undefined}
+                >
+                  {link.label}
+                </a>
+              </li>
             ))}
-          </p>
+          </ul>
         ) : null}
         {item.summary ? (
           <div className="lede">
