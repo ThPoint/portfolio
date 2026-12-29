@@ -39,11 +39,15 @@ function AchievementPage() {
           </b>
           <span>{item.year}</span>
         </div>
-        <h1 className="page-title">{item.title}</h1>
+        <h1 className={item.title.length > 80 ? "page-title page-title-long" : "page-title"}>
+          {item.title}
+        </h1>
         {item.result ? <p className="result">{item.result}</p> : null}
-        <div className="lede">
-          <p>{item.summary}</p>
-        </div>
+        {item.summary ? (
+          <div className="lede">
+            <p>{item.summary}</p>
+          </div>
+        ) : null}
         <Gallery photos={item.photos} />
       </section>
     </SiteFrame>

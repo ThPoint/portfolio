@@ -68,7 +68,7 @@ function Section({
               {item.year}
               {item.result ? <span className="row-result"> · {item.result}</span> : null}
             </span>
-            <p className="row-blurb">{item.summary}</p>
+            {item.summary ? <p className="row-blurb">{item.summary}</p> : null}
           </Link>
         ))}
       </div>
