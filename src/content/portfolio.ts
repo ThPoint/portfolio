@@ -84,7 +84,7 @@ export const interestNote =
 
 export const directions = [
   { index: "01", title: "НИЯУ МИФИ — «Ядерные технологии»" },
-  { index: "02", title: "" },
+  { index: "02", title: "Томский политехнический университет" },
   { index: "03", title: "" },
 ];
 
