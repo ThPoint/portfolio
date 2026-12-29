@@ -237,11 +237,18 @@ export const achievements: Achievement[] = [
   },
   {
     slug: "stars",
-    kind: "forum",
-    title: "«Вместе к звёздам»",
+    kind: "contest",
+    title: "Всероссийский школьный конкурс «Вместе к звездам»",
     year: "2026",
-    summary: "Проект и мероприятие, к которым готовил материалы и выступление.",
-    photos: [],
+    result: "Участник",
+    summary:
+      "Космические исследования, спутниковые технологии и радиолюбительство.",
+    photos: [
+      {
+        src: publicUrl("/media/to-the-stars-2026.jpg"),
+        alt: "Сертификат участника конкурса «Вместе к звездам», 2026",
+      },
+    ],
   },
   {
     slug: "atom-horizons",
