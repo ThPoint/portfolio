@@ -21,6 +21,7 @@ export type Achievement = {
   year: string;
   result?: string;
   summary: string;
+  links?: { label: string; href: string }[];
   photos: Photo[];
 };
 
@@ -228,7 +229,27 @@ export const achievements: Achievement[] = [
     year: "11–15 декабря 2025",
     result: "Сириус",
     summary: "",
-    photos: [],
+    links: [
+      {
+        label: "Лицей «Сириус»",
+        href: "https://lyceum.sirius.ru/partner-programs/profilnaya-obrazovatelnaya-smena-gosudarstvennoy-korporatsii-po-atomnoy-energii-rosatom/",
+      },
+    ],
+    photos: [
+      { src: publicUrl("/media/rosatom-01.jpg"), alt: "Вывеска «Университет Сириус»" },
+      { src: publicUrl("/media/rosatom-02.jpg"), alt: "Ничто так не расширяет сознание, как знания" },
+      { src: publicUrl("/media/rosatom-03.jpg"), alt: "Работа над заданием в аудитории" },
+      { src: publicUrl("/media/rosatom-04.jpg"), alt: "Схема трубопровода и «Атомный остров»" },
+      { src: publicUrl("/media/rosatom-05.jpg"), alt: "Разбор задания на программе" },
+      { src: publicUrl("/media/rosatom-06.jpg"), alt: "Лекция «Юниоры Росатома»" },
+      { src: publicUrl("/media/rosatom-07.jpg"), alt: "На профильной программе" },
+      { src: publicUrl("/media/rosatom-08.jpg"), alt: "Занятие в «Сириусе»" },
+      { src: publicUrl("/media/rosatom-09.jpg"), alt: "Стикеры на схеме АЭС" },
+      { src: publicUrl("/media/rosatom-10.jpg"), alt: "Съёмка с занятия" },
+      { src: publicUrl("/media/rosatom-11.jpg"), alt: "На лекции" },
+      { src: publicUrl("/media/rosatom-12.jpg"), alt: "Кампус на закате" },
+      { src: publicUrl("/media/rosatom-13.jpg"), alt: "Университет «Сириус» вечером" },
+    ],
   },
   {
     slug: "city-pride",

@@ -43,6 +43,15 @@ function AchievementPage() {
           {item.title}
         </h1>
         {item.result ? <p className="result">{item.result}</p> : null}
+        {item.links?.length ? (
+          <p className="ext-links">
+            {item.links.map((link) => (
+              <a key={link.href} href={link.href} target="_blank" rel="noreferrer">
+                {link.label}
+              </a>
+            ))}
+          </p>
+        ) : null}
         {item.summary ? (
           <div className="lede">
             <p>{item.summary}</p>
