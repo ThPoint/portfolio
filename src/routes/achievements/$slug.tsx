@@ -76,7 +76,7 @@ function AchievementPage() {
             </Link>
           </p>
         ) : null}
-        <Gallery photos={item.photos} />
+        <Gallery photos={item.photos} scroll={item.film} />
       </section>
     </SiteFrame>
   );

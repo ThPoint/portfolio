@@ -23,6 +23,7 @@ export type Achievement = {
   summary: string;
   links?: { label: string; href: string; download?: boolean }[];
   projectLink?: { slug: string; label: string };
+  film?: boolean;
   photos: Photo[];
 };
 
@@ -230,6 +231,7 @@ export const achievements: Achievement[] = [
     year: "11–15 декабря 2025",
     result: "Сириус",
     summary: "",
+    film: true,
     links: [
       {
         label: "Лицей «Сириус»",
@@ -341,11 +343,24 @@ export const achievements: Achievement[] = [
     slug: "vsosh",
     kind: "contest",
     title: "ВсОШ по технологии",
-    year: "2025–2026",
-    result: "Победитель",
+    year: "2024–2025",
+    result: "II место · призёр региона",
     summary:
-      "Всероссийская олимпиада школьников по технологии. Проект — электролизёр для получения водорода.",
-    photos: [],
+      "Муниципальный этап — II место, региональный этап — призёр. Всероссийская олимпиада школьников 2024–2025 учебного года по труду (технологии).",
+    photos: [
+      {
+        src: publicUrl("/media/vsosh-muni-2025.jpg"),
+        alt: "Диплом II степени, муниципальный этап ВсОШ по технологии, 2025",
+      },
+      {
+        src: publicUrl("/media/vsosh-region-prize-2025.jpg"),
+        alt: "Диплом призёра регионального этапа ВсОШ по технологии, 2024–2025",
+      },
+      {
+        src: publicUrl("/media/vsosh-region-cert-2025.jpg"),
+        alt: "Сертификат участника регионального этапа ВсОШ по технологии, 2024–2025",
+      },
+    ],
   },
   {
     slug: "big-challenges",

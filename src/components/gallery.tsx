@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import type { Photo } from "@/content/portfolio";
 
-export function Gallery({ photos }: { photos: Photo[] }) {
+export function Gallery({ photos, scroll = false }: { photos: Photo[]; scroll?: boolean }) {
   const [open, setOpen] = useState<number | null>(null);
 
   useEffect(() => {
@@ -30,7 +30,7 @@ export function Gallery({ photos }: { photos: Photo[] }) {
   }
 
   const current = open === null ? null : photos[open];
-  const strip = photos.length > 1;
+  const strip = scroll && photos.length > 1;
 
   return (
     <>
