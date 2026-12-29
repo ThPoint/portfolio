@@ -66,7 +66,7 @@ function AchievementPage() {
         ) : null}
         {item.projectLink ? (
           <p className="project-note">
-            В конкурсе принимал участие проект{" "}
+            {item.projectLink.lead ?? "В конкурсе принимал участие проект"}{" "}
             <Link
               to="/projects/$slug"
               params={{ slug: item.projectLink.slug }}

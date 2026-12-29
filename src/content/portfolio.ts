@@ -22,7 +22,7 @@ export type Achievement = {
   result?: string;
   summary: string;
   links?: { label: string; href: string; download?: boolean }[];
-  projectLink?: { slug: string; label: string };
+  projectLink?: { slug: string; label: string; lead?: string };
   film?: boolean;
   photos: Photo[];
 };
@@ -347,6 +347,7 @@ export const achievements: Achievement[] = [
     result: "II место · призёр региона",
     summary:
       "Муниципальный этап — II место, региональный этап — призёр. Всероссийская олимпиада школьников 2024–2025 учебного года по труду (технологии).",
+    projectLink: { slug: "electrolyzer", label: "Электролизер", lead: "Участвовал с проектом" },
     photos: [
       {
         src: publicUrl("/media/vsosh-muni-2025.jpg"),
