@@ -559,6 +559,59 @@ h1,
   background: var(--line);
 }
 
+.film {
+  margin-top: 36px;
+  overflow: hidden;
+  width: 100%;
+  max-width: 100%;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.film-track {
+  display: flex;
+  width: max-content;
+  animation: film 70s linear infinite;
+}
+.film:hover .film-track,
+.film:focus-within .film-track,
+.film.is-paused .film-track {
+  animation-play-state: paused;
+}
+.film-set {
+  display: flex;
+}
+.film-set button {
+  display: block;
+  flex: 0 0 auto;
+  height: 280px;
+  padding: 0;
+  border: 0;
+  border-right: 1px solid var(--line);
+  background: #efece4;
+}
+.film-set img {
+  display: block;
+  height: 280px;
+  width: auto;
+  max-width: none;
+}
+@keyframes film {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .film {
+    overflow-x: auto;
+  }
+  .film-track {
+    animation: none;
+  }
+}
+
 .shots {
   display: grid;
   grid-template-columns: 1fr;

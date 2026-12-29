@@ -30,19 +30,42 @@ export function Gallery({ photos }: { photos: Photo[] }) {
   }
 
   const current = open === null ? null : photos[open];
+  const strip = photos.length > 1;
 
   return (
     <>
-      <div className="shots">
-        {photos.map((photo, index) => (
-          <figure key={photo.src} className="shot">
-            <button type="button" onClick={() => setOpen(index)} aria-label={photo.alt}>
-              <img src={photo.src} alt={photo.alt} />
-            </button>
-            <figcaption>{photo.alt}</figcaption>
-          </figure>
-        ))}
-      </div>
+      {strip ? (
+        <div className={open === null ? "film" : "film is-paused"}>
+          <div className="film-track">
+            {[0, 1].map((copy) => (
+              <div className="film-set" key={copy} aria-hidden={copy === 1}>
+                {photos.map((photo, index) => (
+                  <button
+                    key={`${copy}-${photo.src}`}
+                    type="button"
+                    onClick={() => setOpen(index)}
+                    aria-label={photo.alt}
+                    tabIndex={copy === 1 ? -1 : 0}
+                  >
+                    <img src={photo.src} alt={copy === 0 ? photo.alt : ""} />
+                  </button>
+                ))}
+              </div>
+            ))}
+          </div>
+        </div>
+      ) : (
+        <div className="shots">
+          {photos.map((photo, index) => (
+            <figure key={photo.src} className="shot">
+              <button type="button" onClick={() => setOpen(index)} aria-label={photo.alt}>
+                <img src={photo.src} alt={photo.alt} />
+              </button>
+              <figcaption>{photo.alt}</figcaption>
+            </figure>
+          ))}
+        </div>
+      )}
       {current ? (
         <div className="lightbox" role="dialog" aria-modal="true" aria-label={current.alt}>
           <div className="lightbox-bar">
