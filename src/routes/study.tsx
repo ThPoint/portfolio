@@ -25,7 +25,6 @@ function StudyPage() {
           <br />
           {study.status}
         </h1>
-        <p className="deck">Гимназия в Кургане, чем интересуюсь и куда хочу дальше.</p>
       </section>
 
       <section className="section">
