@@ -414,10 +414,10 @@ export const achievements: Achievement[] = [
   {
     slug: "science-universe",
     kind: "contest",
-    title: "Научная Вселенная",
+    title: "Всероссийский научно-просветительский конкурс «НАУЧНАЯ ВСЕЛЕННАЯ»",
     year: "",
     result: "Топ-180",
-    summary: "Всероссийский научно-просветительский конкурс «Научная Вселенная».",
+    summary: "",
     photos: [
       {
         src: publicUrl("/media/science-universe.jpg"),
