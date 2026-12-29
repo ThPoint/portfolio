@@ -451,6 +451,26 @@ export const achievements: Achievement[] = [
     ],
   },
   {
+    slug: "science-innovation",
+    kind: "contest",
+    title: "Международный конкурс научно-исследовательских работ «SCIENCE AND INNOVATION – 2025»",
+    year: "19–21 марта 2025",
+    result: "I место",
+    summary:
+      "Чебоксары. Направление «Техника и технологии. Разработка технических моделей», возрастная группа 9–11 классы.",
+    projectLink: {
+      slug: "electrolyzer",
+      label: "Создание водородной горелки",
+      lead: "Участвовал с проектом",
+    },
+    photos: [
+      {
+        src: publicUrl("/media/science-innovation-2025.jpg"),
+        alt: "Диплом I места конкурса «SCIENCE AND INNOVATION – 2025»",
+      },
+    ],
+  },
+  {
     slug: "young-researchers",
     kind: "conference",
     title: "XXVI Всероссийская конференция-конкурс «Юные исследователи — науке и технике»",
