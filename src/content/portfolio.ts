@@ -17,7 +17,7 @@ export type Project = {
 
 export type Achievement = {
   slug: string;
-  kind: "forum" | "contest" | "conference";
+  kind: "forum" | "contest" | "conference" | "honor";
   title: string;
   year: string;
   result?: string;
@@ -885,6 +885,16 @@ export const achievements: Achievement[] = [
         alt: "Сертификат участника Международного математического диктанта 2026",
       },
     ],
+  },
+  {
+    slug: "pride-of-kurgan",
+    kind: "honor",
+    title: "Галерея «Дети — гордость города Кургана»",
+    year: "24 июня 2026",
+    result: "Номинация «Интеллект»",
+    summary:
+      "Занесён решением Курганской городской Думы от 24.06.2026 № 99 за высокие достижения в сфере интеллектуальной и научно-исследовательской деятельности. Диплом будет позже.",
+    photos: [],
   },
 ];
 

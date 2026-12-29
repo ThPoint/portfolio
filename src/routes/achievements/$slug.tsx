@@ -35,7 +35,13 @@ function AchievementPage() {
         </Link>
         <div className="kicker" style={{ marginTop: 28 }}>
           <b>
-            {item.kind === "forum" ? "Форум" : item.kind === "conference" ? "Конференция" : "Конкурс"}
+            {item.kind === "forum"
+              ? "Форум"
+              : item.kind === "conference"
+                ? "Конференция"
+                : item.kind === "honor"
+                  ? "Признание"
+                  : "Конкурс"}
           </b>
           {item.year ? <span>{item.year}</span> : null}
         </div>

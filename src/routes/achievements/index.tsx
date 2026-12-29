@@ -13,6 +13,7 @@ function AchievementsPage() {
   const forums = achievements.filter((item) => item.kind === "forum");
   const contests = achievements.filter((item) => item.kind === "contest");
   const conferences = achievements.filter((item) => item.kind === "conference");
+  const honors = achievements.filter((item) => item.kind === "honor");
 
   return (
     <SiteFrame active="achievements">
@@ -34,6 +35,7 @@ function AchievementsPage() {
       <Section index="01" label="Форумы" items={forums} />
       <Section index="02" label="Конкурсы" items={contests} />
       <Section index="03" label="Конференции" items={conferences} />
+      <Section index="04" label="Признание" items={honors} />
     </SiteFrame>
   );
 }
