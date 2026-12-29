@@ -236,8 +236,7 @@ export const achievements: Achievement[] = [
       },
       {
         label: "Презентация защиты «Тайна АЭС: разгадай код энергии!»",
-        href: publicUrl("/media/rosatom-sirius.pptx"),
-        download: true,
+        href: "https://cloud.mail.ru/public/EmtN/6XkCdm33A",
       },
     ],
     photos: [
