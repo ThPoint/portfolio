@@ -384,6 +384,12 @@ export const achievements: Achievement[] = [
     result: "Участник",
     summary:
       "В 2025 году участвовал во Всероссийском конкурсе «Большая перемена»: конкурсные треки для школьников 8–10 классов.",
+    links: [
+      {
+        label: "Эссе о деде",
+        href: "https://cloud.mail.ru/public/Tm7U/dzoCokqFy",
+      },
+    ],
     photos: [
       {
         src: publicUrl("/media/big-break-2025.jpg"),
