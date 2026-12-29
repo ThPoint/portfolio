@@ -671,6 +671,38 @@ export const achievements: Achievement[] = [
       },
     ],
   },
+  {
+    slug: "dano-2025",
+    kind: "contest",
+    title: "Национальная олимпиада по анализу данных DANO",
+    year: "2025",
+    result: "Участник",
+    summary: "Второй (отборочный) этап. Москва.",
+    photos: [
+      {
+        src: publicUrl("/media/dano-2025.jpg"),
+        alt: "Сертификат участника второго этапа олимпиады DANO, Москва, 2025",
+      },
+    ],
+  },
+  {
+    slug: "dano-2026",
+    kind: "contest",
+    title: "Национальная олимпиада по анализу данных DANO",
+    year: "2026",
+    result: "Призёр",
+    summary: "Призовое место в первом (отборочном) этапе. Москва.",
+    photos: [
+      {
+        src: publicUrl("/media/dano-2026-prize.jpg"),
+        alt: "Диплом призёра первого этапа олимпиады DANO, Москва, 2026",
+      },
+      {
+        src: publicUrl("/media/dano-2026.jpg"),
+        alt: "Сертификат участника первого этапа олимпиады DANO, Москва, 2026",
+      },
+    ],
+  },
 ];
 
 export function getProject(slug: string) {
