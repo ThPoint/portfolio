@@ -28,7 +28,7 @@ function Home() {
           <Link to="/study" className="edu-btn">
             Образование
           </Link>
-          <p>{person.schoolLine}</p>
+          <p>{person.grade}</p>
         </div>
         <div className="lede">
           {about.map((paragraph) => (
