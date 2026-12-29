@@ -451,6 +451,16 @@ h1,
 .ext-links a:hover {
   color: var(--ink);
 }
+.project-note {
+  margin-top: 22px;
+  max-width: 46rem;
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+.project-note .edu-btn {
+  margin-left: 8px;
+  vertical-align: middle;
+}
 .subject-list {
   list-style: none;
   margin: 0;

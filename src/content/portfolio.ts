@@ -22,6 +22,7 @@ export type Achievement = {
   result?: string;
   summary: string;
   links?: { label: string; href: string; download?: boolean }[];
+  projectLink?: { slug: string; label: string };
   photos: Photo[];
 };
 
@@ -410,10 +411,16 @@ export const achievements: Achievement[] = [
   {
     slug: "vzlet",
     kind: "contest",
-    title: "Взлёт",
+    title: "Инженерные проекты «Взлёт»",
     year: "2025",
-    summary: "Конкурс «Взлёт».",
-    photos: [],
+    summary: "Региональный конкурс в номинации инженерные проекты «Взлёт».",
+    projectLink: { slug: "electrolyzer", label: "Создание водородной горелки" },
+    photos: [
+      {
+        src: publicUrl("/media/vzlet-2025.jpg"),
+        alt: "Сертификат участника конкурса «Взлёт», 2025",
+      },
+    ],
   },
   {
     slug: "stipend",
