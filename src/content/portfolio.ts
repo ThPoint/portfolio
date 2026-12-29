@@ -328,6 +328,11 @@ export const achievements: Achievement[] = [
     year: "11–17 сентября 2026",
     result: "Участник",
     summary: "Екатеринбург. В числе 10 000 молодых лидеров из 191 страны.",
+    projectLink: {
+      slug: "implants",
+      label: "Импланты",
+      lead: "За эти пару дней был разработан проект",
+    },
     links: [
       {
         label: "Сайт фестиваля",
@@ -356,10 +361,6 @@ export const achievements: Achievement[] = [
       {
         src: publicUrl("/media/mfm-2026-04.jpg"),
         alt: "Занятие про импланты и индивидуализацию",
-      },
-      {
-        src: publicUrl("/media/mfm-2026-05.jpg"),
-        alt: "Обсуждение методики создания имплантов",
       },
       {
         src: publicUrl("/media/mfm-2026-06.jpg"),
