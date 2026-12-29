@@ -11,6 +11,7 @@ export type Project = {
   year: string;
   blurb: string;
   paragraphs: string[];
+  links?: { label: string; href: string }[];
   photos: Photo[];
 };
 
@@ -115,6 +116,12 @@ export const projects: Project[] = [
     paragraphs: [
       "На этой установке разбирался, как ток взаимодействует с электролитами, насколько водород взрывоопасен и почему идею водородной энергетики надолго отложили.",
       "Проект шёл на олимпиаду по технологии. Чертежи и фотографии хода работы можно добавить сюда отдельно.",
+    ],
+    links: [
+      {
+        label: "Сборник Томского политехнического университета",
+        href: "https://cloud.mail.ru/public/PVgi/8qVYTfVUo",
+      },
     ],
     photos: [],
   },

@@ -46,6 +46,17 @@ function ProjectPage() {
             <p key={paragraph}>{paragraph}</p>
           ))}
         </div>
+        {project.links?.length ? (
+          <ul className="ext-links">
+            {project.links.map((link) => (
+              <li key={link.href}>
+                <a href={link.href} target="_blank" rel="noreferrer">
+                  {link.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        ) : null}
         <Gallery photos={project.photos} />
       </section>
     </SiteFrame>
