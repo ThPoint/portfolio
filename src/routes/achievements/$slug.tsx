@@ -77,6 +77,7 @@ function AchievementPage() {
           </p>
         ) : null}
         <Gallery photos={item.photos} scroll={item.film} />
+        {item.filmPhotos?.length ? <Gallery photos={item.filmPhotos} scroll /> : null}
       </section>
     </SiteFrame>
   );

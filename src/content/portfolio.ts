@@ -25,6 +25,7 @@ export type Achievement = {
   links?: { label: string; href: string; download?: boolean }[];
   projectLink?: { slug: string; label: string; lead?: string };
   film?: boolean;
+  filmPhotos?: Photo[];
   photos: Photo[];
 };
 
@@ -337,6 +338,128 @@ export const achievements: Achievement[] = [
       {
         src: publicUrl("/media/mfm-2026.jpg"),
         alt: "Сертификат участника Международного фестиваля молодёжи, Екатеринбург, 11–17 сентября 2026",
+      },
+    ],
+    filmPhotos: [
+      {
+        src: publicUrl("/media/mfm-2026-01.jpg"),
+        alt: "Фасад с символикой Международного фестиваля молодёжи 2026",
+      },
+      {
+        src: publicUrl("/media/mfm-2026-02.jpg"),
+        alt: "Центр гостеприимства и Дворец водных видов спорта",
+      },
+      {
+        src: publicUrl("/media/mfm-2026-03.jpg"),
+        alt: "Лекция об имплантах при черепно-мозговой травме",
+      },
+      {
+        src: publicUrl("/media/mfm-2026-04.jpg"),
+        alt: "Занятие про импланты и индивидуализацию",
+      },
+      {
+        src: publicUrl("/media/mfm-2026-05.jpg"),
+        alt: "Обсуждение методики создания имплантов",
+      },
+      {
+        src: publicUrl("/media/mfm-2026-06.jpg"),
+        alt: "Концерт на фестивале",
+      },
+      {
+        src: publicUrl("/media/mfm-2026-07.jpg"),
+        alt: "Кампус «Сириуса» во время фестиваля",
+      },
+      {
+        src: publicUrl("/media/mfm-2026-08.jpg"),
+        alt: "Автомат с шапками-ушанками",
+      },
+      {
+        src: publicUrl("/media/mfm-2026-09.jpg"),
+        alt: "Дом спорта",
+      },
+      {
+        src: publicUrl("/media/mfm-2026-10.jpg"),
+        alt: "Световая инсталляция с подсолнухами",
+      },
+      {
+        src: publicUrl("/media/mfm-2026-11.jpg"),
+        alt: "Экспозиция типов почв",
+      },
+      {
+        src: publicUrl("/media/mfm-2026-12.jpg"),
+        alt: "Вертикальная ферма компании «Рост»",
+      },
+      {
+        src: publicUrl("/media/mfm-2026-13.jpg"),
+        alt: "Лабораторный бокс с проростками",
+      },
+      {
+        src: publicUrl("/media/mfm-2026-14.jpg"),
+        alt: "Лабораторное оборудование на выставке",
+      },
+      {
+        src: publicUrl("/media/mfm-2026-15.jpg"),
+        alt: "Дегустация молока",
+      },
+      {
+        src: publicUrl("/media/mfm-2026-16.jpg"),
+        alt: "Изолятор с перчатками на стенде",
+      },
+      {
+        src: publicUrl("/media/mfm-2026-17.jpg"),
+        alt: "Занятие по сегментации снимков для модели черепа",
+      },
+      {
+        src: publicUrl("/media/mfm-2026-18.jpg"),
+        alt: "Мастерская с травяными букетами",
+      },
+      {
+        src: publicUrl("/media/mfm-2026-19.jpg"),
+        alt: "Участник с карточкой 44",
+      },
+      {
+        src: publicUrl("/media/mfm-2026-20.jpg"),
+        alt: "У входа «Следуй за мечтой»",
+      },
+      {
+        src: publicUrl("/media/mfm-2026-21.jpg"),
+        alt: "Флаги стран-участниц",
+      },
+      {
+        src: publicUrl("/media/mfm-2026-22.jpg"),
+        alt: "Общий зал фестиваля",
+      },
+      {
+        src: publicUrl("/media/mfm-2026-23.jpg"),
+        alt: "Концерт в главном зале",
+      },
+      {
+        src: publicUrl("/media/mfm-2026-24.jpg"),
+        alt: "Сборка учебной модели",
+      },
+      {
+        src: publicUrl("/media/mfm-2026-25.jpg"),
+        alt: "Учебная модель в руках",
+      },
+      {
+        src: publicUrl("/media/mfm-2026-26.jpg"),
+        alt: "Общая фотография у фигуры леопарда",
+      },
+      {
+        src: publicUrl("/media/mfm-2026-27.jpg"),
+        alt: "Презентация спутниковой группировки",
+      },
+      {
+        src: publicUrl("/media/mfm-2026-28.jpg"),
+        alt: "Выставочный стол делегации",
+      },
+      {
+        src: publicUrl("/media/mfm-2026-29.jpg"),
+        alt: "Рассказ о космическом микроскопе",
+      },
+      {
+        src: publicUrl("/media/mfm-2026-30.jpg"),
+        alt: "Макет с градирней",
       },
     ],
   },

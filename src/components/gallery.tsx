@@ -36,7 +36,12 @@ export function Gallery({ photos, scroll = false }: { photos: Photo[]; scroll?: 
     <>
       {strip ? (
         <div className={open === null ? "film" : "film is-paused"}>
-          <div className="film-track">
+          <div
+            className="film-track"
+            style={
+              photos.length > 18 ? { animationDuration: `${photos.length * 4.5}s` } : undefined
+            }
+          >
             {[0, 1].map((copy) => (
               <div className="film-set" key={copy} aria-hidden={copy === 1}>
                 {photos.map((photo, index) => (
