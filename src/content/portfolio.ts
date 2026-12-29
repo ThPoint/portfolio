@@ -16,7 +16,7 @@ export type Project = {
 
 export type Achievement = {
   slug: string;
-  kind: "event" | "contest";
+  kind: "forum" | "contest" | "conference";
   title: string;
   year: string;
   result?: string;
@@ -205,7 +205,7 @@ export const projects: Project[] = [
 export const achievements: Achievement[] = [
   {
     slug: "liquid-nitrogen",
-    kind: "event",
+    kind: "forum",
     title: "«Азотный шок»",
     year: "2025",
     result: "Организатор",
@@ -215,7 +215,7 @@ export const achievements: Achievement[] = [
   },
   {
     slug: "stars",
-    kind: "event",
+    kind: "forum",
     title: "«Вместе к звёздам»",
     year: "2026",
     summary: "Проект и мероприятие, к которым готовил материалы и выступление.",
@@ -223,7 +223,7 @@ export const achievements: Achievement[] = [
   },
   {
     slug: "atom-horizons",
-    kind: "event",
+    kind: "forum",
     title: "Горизонты атома",
     year: "2025",
     result: "Росатом · Сургут",
@@ -233,7 +233,7 @@ export const achievements: Achievement[] = [
   },
   {
     slug: "city-pride",
-    kind: "event",
+    kind: "forum",
     title: "Дети — гордость города",
     year: "2025",
     summary: "Городская награда за учёбу, проекты и общественную работу.",
@@ -241,7 +241,7 @@ export const achievements: Achievement[] = [
   },
   {
     slug: "we-together",
-    kind: "event",
+    kind: "forum",
     title: "«Мы вместе»",
     year: "2025",
     summary: "Волонтёрские дела: школа, город, регион.",
@@ -249,7 +249,7 @@ export const achievements: Achievement[] = [
   },
   {
     slug: "npk",
-    kind: "event",
+    kind: "conference",
     title: "Научно-практическая конференция",
     year: "2025–2026",
     summary: "Доклады и сертификаты научно-практических конференций.",
@@ -257,7 +257,7 @@ export const achievements: Achievement[] = [
   },
   {
     slug: "july-shift",
-    kind: "event",
+    kind: "forum",
     title: "Июльская смена",
     year: "2026",
     summary: "Образовательная смена.",
@@ -274,7 +274,7 @@ export const achievements: Achievement[] = [
   },
   {
     slug: "druzhina",
-    kind: "event",
+    kind: "forum",
     title: "Богатырская дружина",
     year: "2025",
     summary: "Смена и командная программа.",
@@ -282,7 +282,7 @@ export const achievements: Achievement[] = [
   },
   {
     slug: "spbgu",
-    kind: "event",
+    kind: "forum",
     title: "СПбГУ",
     year: "2026",
     summary: "Сертификат мероприятия Санкт-Петербургского государственного университета.",
@@ -290,7 +290,7 @@ export const achievements: Achievement[] = [
   },
   {
     slug: "ecosystem",
-    kind: "event",
+    kind: "forum",
     title: "Экосистема. Заповедный край",
     year: "2026",
     summary: "Форум «Экосистема. Заповедный край — 2026».",
@@ -298,7 +298,7 @@ export const achievements: Achievement[] = [
   },
   {
     slug: "opening-space",
-    kind: "event",
+    kind: "conference",
     title: "Открывая космос",
     year: "2026",
     summary: "Конференция «Открывая космос — 2026».",
@@ -306,7 +306,7 @@ export const achievements: Achievement[] = [
   },
   {
     slug: "physics-day",
-    kind: "event",
+    kind: "forum",
     title: "Физика",
     year: "2025",
     summary: "Фотография с физического мероприятия.",
@@ -344,7 +344,7 @@ export const achievements: Achievement[] = [
   },
   {
     slug: "young-researchers",
-    kind: "contest",
+    kind: "conference",
     title: "Юные исследователи — науке и технике",
     year: "2025",
     result: "III место",

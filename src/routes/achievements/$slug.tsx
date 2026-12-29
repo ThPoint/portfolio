@@ -34,7 +34,9 @@ function AchievementPage() {
           ← Все достижения
         </Link>
         <div className="kicker" style={{ marginTop: 28 }}>
-          <b>{item.kind === "event" ? "Мероприятие" : "Конкурс"}</b>
+          <b>
+            {item.kind === "forum" ? "Форум" : item.kind === "conference" ? "Конференция" : "Конкурс"}
+          </b>
           <span>{item.year}</span>
         </div>
         <h1 className="page-title">{item.title}</h1>

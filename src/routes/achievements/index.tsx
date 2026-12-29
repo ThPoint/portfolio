@@ -10,26 +10,30 @@ export const Route = createFileRoute("/achievements/")({
 });
 
 function AchievementsPage() {
-  const events = achievements.filter((item) => item.kind === "event");
+  const forums = achievements.filter((item) => item.kind === "forum");
   const contests = achievements.filter((item) => item.kind === "contest");
+  const conferences = achievements.filter((item) => item.kind === "conference");
 
   return (
     <SiteFrame active="achievements">
       <section className="section">
         <div className="kicker">
           <b>Достижения</b>
-          <span>Форумы, затем конкурсы</span>
+          <span>Форумы. Конкурсы. Конференции</span>
         </div>
         <h1 className="page-title">
-          Сначала события.
+          Форумы.
           <br />
-          Потом конкурсы.
+          Конкурсы.
+          <br />
+          Конференции.
         </h1>
-        <p className="deck">Каждая строка открывается: коротко о деле, фотографии и диплом.</p>
+        <p className="deck">Каждая строка открывается: коротко о деле и фотографии.</p>
       </section>
 
-      <Section index="01" label="Форумы и мероприятия" items={events} />
+      <Section index="01" label="Форумы" items={forums} />
       <Section index="02" label="Конкурсы" items={contests} />
+      <Section index="03" label="Конференции" items={conferences} />
     </SiteFrame>
   );
 }
