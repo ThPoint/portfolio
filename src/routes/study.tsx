@@ -34,7 +34,7 @@ function StudyPage() {
         </div>
         <div className="prose">
           <p>
-            {study.school}, город {study.city}, {study.status}.
+            {study.school}, {study.status}.
           </p>
         </div>
       </section>
