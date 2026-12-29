@@ -321,6 +321,26 @@ export const achievements: Achievement[] = [
     ],
   },
   {
+    slug: "mfm-2026",
+    kind: "forum",
+    title: "Международный фестиваль молодёжи",
+    year: "11–17 сентября 2026",
+    result: "Участник",
+    summary: "Екатеринбург. В числе 10 000 молодых лидеров из 191 страны.",
+    links: [
+      {
+        label: "Сайт фестиваля",
+        href: "https://wyffest.com/events/mfm2026",
+      },
+    ],
+    photos: [
+      {
+        src: publicUrl("/media/mfm-2026.jpg"),
+        alt: "Сертификат участника Международного фестиваля молодёжи, Екатеринбург, 11–17 сентября 2026",
+      },
+    ],
+  },
+  {
     slug: "npk",
     kind: "conference",
     title: "Научно-практическая конференция",
