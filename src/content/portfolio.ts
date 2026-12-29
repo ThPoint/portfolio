@@ -710,6 +710,20 @@ export const achievements: Achievement[] = [
       },
     ],
   },
+  {
+    slug: "math-dictation",
+    kind: "contest",
+    title: "Международный математический диктант",
+    year: "2026",
+    result: "Участник",
+    summary: "",
+    photos: [
+      {
+        src: publicUrl("/media/math-dictation-2026.jpg"),
+        alt: "Сертификат участника Международного математического диктанта 2026",
+      },
+    ],
+  },
 ];
 
 export function getProject(slug: string) {
