@@ -331,11 +331,11 @@ export const achievements: Achievement[] = [
   },
   {
     slug: "synthesis",
-    kind: "contest",
-    title: "«Синтез будущего»",
+    kind: "conference",
+    title: "Межрегиональная молодёжная научно-практическая конференция «Синтез будущего»",
     year: "2025",
     result: "Победитель",
-    summary: "Победитель олимпиады «Синтез будущего».",
+    summary: "",
     photos: [],
   },
   {
