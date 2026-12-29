@@ -1,3 +1,5 @@
+import { publicUrl } from "@/lib/public-url";
+
 export type Photo = { src: string; alt: string };
 
 export type Project = {
@@ -392,7 +394,7 @@ export const achievements: Achievement[] = [
     title: "Медаль",
     year: "2026",
     summary: "Памятная медаль.",
-    photos: [{ src: "/media/medal.jpg", alt: "Медаль" }],
+    photos: [{ src: publicUrl("/media/medal.jpg"), alt: "Медаль" }],
   },
   {
     slug: "alabuga",

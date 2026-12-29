@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteFrame } from "@/components/site-frame";
 import { ProjectMeta } from "@/components/project-meta";
 import { about, person, projects } from "@/content/portfolio";
+import { publicUrl } from "@/lib/public-url";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -35,9 +36,9 @@ function Home() {
           ))}
         </div>
         <div className="home-photos">
-          <img src="/media/portrait.jpg" alt="Матвей Пугачев в классе" />
-          <img src="/media/flag.jpg" alt="Матвей Пугачев на площадке, за спиной флаг и горы" />
-          <img src="/media/night.jpg" alt="Матвей Пугачев вечером у подсвеченного кампуса" />
+          <img src={publicUrl("/media/portrait.jpg")} alt="Матвей Пугачев в классе" />
+          <img src={publicUrl("/media/flag.jpg")} alt="Матвей Пугачев на площадке, за спиной флаг и горы" />
+          <img src={publicUrl("/media/night.jpg")} alt="Матвей Пугачев вечером у подсвеченного кампуса" />
         </div>
       </section>
 
@@ -77,7 +78,7 @@ function Home() {
         </div>
         <figure className="ticket">
           <img
-            src="/media/ticket.jpg"
+            src={publicUrl("/media/ticket.jpg")}
             alt="Сертификат: имя Матвея Пугачева зарегистрировано для полёта на малом космическом аппарате «Иоффе-1», 2026"
           />
         </figure>
