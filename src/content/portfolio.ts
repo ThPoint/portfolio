@@ -393,6 +393,16 @@ export const achievements: Achievement[] = [
     photos: [],
   },
   {
+    slug: "big-challenges-prep",
+    kind: "contest",
+    title: "Проектная смена «Большие Вызовы. Подготовка»",
+    year: "",
+    result: "26 академических часов",
+    summary:
+      "Прошёл обучение в количестве 26 академических часов в направлении «Передовые производственные технологии».",
+    photos: [],
+  },
+  {
     slug: "icebreaker",
     kind: "contest",
     title: "Ледокол Знаний",
