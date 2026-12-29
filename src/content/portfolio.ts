@@ -656,6 +656,21 @@ export const achievements: Achievement[] = [
       },
     ],
   },
+  {
+    slug: "pilotage",
+    kind: "contest",
+    title:
+      "Всероссийский конкурс исследовательских и проектных работ школьников «Высший пилотаж»",
+    year: "4 апреля 2026",
+    result: "Участник заключительного этапа",
+    summary: "Направление «Технические и инженерные науки».",
+    photos: [
+      {
+        src: publicUrl("/media/pilotage-2026.jpg"),
+        alt: "Сертификат участника заключительного этапа конкурса «Высший пилотаж», 4 апреля 2026",
+      },
+    ],
+  },
 ];
 
 export function getProject(slug: string) {
